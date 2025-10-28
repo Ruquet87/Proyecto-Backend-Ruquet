@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "status": true,
+    "title": "Guitarra eléctrica",
+    "description": "Modelo Stratocaster",
+    "code": "GTR001",
+    "price": 200000,
+    "stock": 5,
+    "category": "instrumentos"
+  },
+  {
+    "id": 2,
+    "status": true,
+    "title": "Bajo eléctrico",
+    "description": "Modelo Precision",
+    "code": "BJO002",
+    "price": 180000,
+    "stock": 3,
+    "category": "instrumentos"
+  },
+  {
+    "id": 3,
+    "status": true,
+    "title": "Amplificador",
+    "description": "Amplificador de guitarra 50W",
+    "code": "AMP003",
+    "price": 150000,
+    "stock": 2,
+    "category": "accesorios"
+  }
+]
