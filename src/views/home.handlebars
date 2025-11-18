@@ -1,0 +1,17 @@
+<h1>Home - Listado de productos</h1>
+{{#if products.length}}
+  <ul>
+    {{#each products}}
+      <li>
+        <strong>{{title}}</strong>
+        —
+        {{description}}
+        — ${{price}}
+        — Stock:
+        {{stock}}
+      </li>
+    {{/each}}
+  </ul>
+{{else}}
+  <p>No hay productos aún.</p>
+{{/if}}

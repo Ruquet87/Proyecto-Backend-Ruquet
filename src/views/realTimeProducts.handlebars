@@ -1,0 +1,23 @@
+<h1>Productos (Real Time)</h1>
+<div id="products-container">
+  {{#if products.length}}
+    <ul id="products-list">
+      {{#each products}}
+        <li data-id="{{id}}">
+          <strong>{{title}}</strong>
+          —
+          {{description}}
+          — ${{price}}
+          — Stock:
+          {{stock}}
+        </li>
+      {{/each}}
+    </ul>
+  {{else}}
+    <p id="no-products">No hay productos aún.</p>
+  {{/if}}
+</div>
+<p>
+  Puedes crear productos mediante la API POST /api/products y al crear/eliminar
+  se actualizará esta vista automáticamente.
+</p>
